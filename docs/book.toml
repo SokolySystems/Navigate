@@ -11,4 +11,4 @@ create-missing = false
 
 [output.html]
 mathjax-support = true
-git-repository-url = "https://github.com/luofang34/Navigate"
+git-repository-url = "https://github.com/SokolySystems/Navigate"
