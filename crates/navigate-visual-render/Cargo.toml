@@ -13,7 +13,7 @@ navigate-visual.workspace = true
 nalgebra = { workspace = true, features = ["std"] }
 image = { workspace = true, features = ["png", "jpeg"] }
 thiserror.workspace = true
-wgpu = "30"
+wgpu = "31"
 bytemuck = "1"
 futures-channel = "0.3"
 sha2 = "0.11"
