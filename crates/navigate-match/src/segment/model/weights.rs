@@ -273,10 +273,10 @@ pub(super) fn load_dir(
 
     let dec = config.decoder_hidden_size;
     let mut linear_c = Vec::with_capacity(4);
-    for s in 0..4 {
+    for (s, &hidden_size) in config.hidden_sizes.iter().enumerate() {
         linear_c.push(archive.linear(
             &format!("decode_head.linear_c.{s}.proj"),
-            config.hidden_sizes[s],
+            hidden_size,
             dec,
             device,
         )?);
