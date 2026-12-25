@@ -6,6 +6,7 @@
 
 use core::fmt;
 use core::ops::Deref;
+use core::str::FromStr;
 
 /// The largest identifier length in UTF-8 bytes.
 pub const MAX_IDENT_BYTES: usize = 32;
@@ -112,6 +113,14 @@ impl AsRef<str> for Ident {
     }
 }
 
+impl FromStr for Ident {
+    type Err = IdentError;
+
+    fn from_str(text: &str) -> Result<Self, IdentError> {
+        Self::try_new(text)
+    }
+}
+
 impl TryFrom<&str> for Ident {
     type Error = IdentError;
 
@@ -170,6 +179,8 @@ mod tests {
             Ident::try_from(wide.as_str()),
             Err(IdentError::TooLong { len: 33 })
         );
+        assert_eq!(wide.parse::<Ident>(), Err(IdentError::TooLong { len: 33 }));
+        assert_eq!("RW09L".parse(), Ident::try_new("RW09L"));
         assert_eq!(
             Ident::try_new(&"東".repeat(10)).map(|i| i.chars().count()),
             Ok(10)

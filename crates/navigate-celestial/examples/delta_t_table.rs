@@ -147,7 +147,7 @@ fn interpolate(rows: &[Row], day: f64) -> Result<f64, Error> {
     rows.windows(2)
         .find_map(|pair| {
             let ((d0, v0, _), (d1, v1, _)) = (pair[0], pair[1]);
-            (d0 <= day && day <= d1).then(|| v0 + (v1 - v0) * (day - d0) / (d1 - d0))
+            (d0 <= day && day <= d1).then_some(v0 + (v1 - v0) * (day - d0) / (d1 - d0))
         })
         .ok_or_else(|| format!("no rows around MJD {day}").into())
 }
