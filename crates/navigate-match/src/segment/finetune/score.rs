@@ -67,7 +67,7 @@ impl Score {
             };
             self.class_iou.insert(name.to_owned(), val);
         }
-        self.mean_iou = (iou_count > 0).then(|| iou_sum / (iou_count as f64));
+        self.mean_iou = (iou_count > 0).then_some(iou_sum / (iou_count as f64));
 
         let air = usize::from(AIRFRAME);
         let prop = usize::from(PROPELLER);
