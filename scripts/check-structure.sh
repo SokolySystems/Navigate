@@ -2,7 +2,8 @@
 # Structural conventions: no mod.rs, bounded file sizes, lib.rs stays a
 # re-export surface, every lib.rs opens with a crate-level doc comment,
 # each lockfile resolves one wgpu major version, the root LICENSE is the
-# GNU AGPL version 3, and git holds no build output and no file over 5 MiB.
+# GNU AGPL version 3, each package states its licence, and git holds no build
+# output and no file over 5 MiB.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -98,6 +99,17 @@ while IFS= read -r path; do
         fail=1
     fi
 done < <(git ls-files)
+
+# Every package states its licence, so that a licence check in a repository that
+# depends on it can read the licence from the manifest.
+while IFS= read -r manifest; do
+    [ -f "$manifest" ] || continue
+    grep -q '^\[package\]' "$manifest" || continue
+    if ! grep -qE '^license(\.workspace)? = ' "$manifest"; then
+        echo "FAIL: $manifest — every package must declare its license" >&2
+        fail=1
+    fi
+done < <(git ls-files 'Cargo.toml' '*/Cargo.toml')
 
 # A crate for crates.io states its licence and ships its licence text and
 # README, so that the package stands alone.

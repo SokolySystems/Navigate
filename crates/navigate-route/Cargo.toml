@@ -2,6 +2,7 @@
 name = "navigate-route"
 description = "Route validation and leg-sequencing execution on any body"
 edition.workspace = true
+license.workspace = true
 version.workspace = true
 rust-version.workspace = true
 publish.workspace = true

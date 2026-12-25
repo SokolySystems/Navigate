@@ -2,6 +2,7 @@
 name = "navigate-astrodynamics"
 description = "Planetary bodies, gravity fields, coordinate time scales, and frame rotations without heap allocation"
 edition.workspace = true
+license.workspace = true
 version.workspace = true
 rust-version.workspace = true
 publish.workspace = true

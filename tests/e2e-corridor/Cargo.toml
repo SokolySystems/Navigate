@@ -3,6 +3,7 @@ name = "e2e-corridor-tests"
 description = "Opaque-box end-to-end test suite for visual corridor navigation upgrades"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 rust-version.workspace = true
 publish = false
 

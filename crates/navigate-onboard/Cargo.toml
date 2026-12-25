@@ -2,6 +2,7 @@
 name = "navigate-onboard"
 description = "The onboard boundary: navigator and flight-director traits, a declared sensor suite, and the reference composition"
 edition.workspace = true
+license.workspace = true
 version.workspace = true
 rust-version.workspace = true
 publish.workspace = true

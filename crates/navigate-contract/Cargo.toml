@@ -2,6 +2,7 @@
 name = "navigate-contract"
 description = "Typed boundary vocabulary external consumers pin: solutions, integrity, stamps, physical time, plans, guidance setpoints, draft aiding schema"
 edition.workspace = true
+license.workspace = true
 version.workspace = true
 rust-version.workspace = true
 publish.workspace = true

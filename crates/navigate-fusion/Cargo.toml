@@ -2,6 +2,7 @@
 name = "navigate-fusion"
 description = "Navigation filters: typed observations, admission gates, correlation discipline, integrity assessment"
 edition.workspace = true
+license.workspace = true
 version.workspace = true
 rust-version.workspace = true
 publish.workspace = true

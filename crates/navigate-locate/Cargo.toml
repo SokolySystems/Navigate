@@ -3,6 +3,7 @@ name = "navigate-locate"
 description = "Camera pose of one photo or flight corridor from map imagery, terrain, and a place index"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 rust-version.workspace = true
 publish.workspace = true
 

@@ -3,6 +3,7 @@ name = "navigate-locate-web"
 description = "The Navigate locate pipeline as a WebAssembly module for a browser Web Worker"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 rust-version.workspace = true
 publish.workspace = true
 
