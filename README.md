@@ -107,6 +107,8 @@ release build. CI runs the same gates.
 
 ## Licence
 
+Copyright (C) 2026 Fang Luo.
+
 Navigate source code is free software under the GNU Affero General Public
 License, version 3 or later. Refer to [LICENSE](LICENSE). Some files keep their
 own notices, for example `crates/navigate-celestial/LICENSE-ERFA`.

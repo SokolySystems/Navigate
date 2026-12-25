@@ -2,6 +2,7 @@
 name = "navigate-guidance"
 description = "Surface, orbital, entry, and descent guidance from a solution plus a target to setpoints"
 edition.workspace = true
+license.workspace = true
 version.workspace = true
 rust-version.workspace = true
 publish.workspace = true

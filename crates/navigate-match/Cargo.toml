@@ -3,6 +3,7 @@ name = "navigate-match"
 description = "Learned image matchers and semantic segmentation on burn for browsers, native GPUs, and CPUs"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
 rust-version.workspace = true
 publish.workspace = true
 

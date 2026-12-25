@@ -2,6 +2,7 @@
 name = "navigate-data"
 description = "Navigation data contract: content-addressed mission packages, canonical manifests, digests, verification, read and fetch ports"
 edition.workspace = true
+license.workspace = true
 version.workspace = true
 rust-version.workspace = true
 publish.workspace = true
